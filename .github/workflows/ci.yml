@@ -26,6 +26,6 @@ jobs:
         run: go build ./...
 
       - name: GoShip
-        uses: saintedlama/goship@v1
+        uses: saintedlama/goship@v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
